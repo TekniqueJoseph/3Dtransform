@@ -14,10 +14,11 @@ img{
     height: 250px;
 }
 
-#pic1{
-    border-radius: 50%;
+#pic1:hover{
+    transition: 3000ms;
+    transform: translateX(405px);
 }
 
 #pic2{
-    border-radius: 50%;
+    
 }
