@@ -13,3 +13,11 @@ img{
     width: 400px;
     height: 250px;
 }
+
+#pic1{
+    border-radius: 50%;
+}
+
+#pic2{
+    border-radius: 50%;
+}
