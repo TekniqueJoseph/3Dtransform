@@ -21,7 +21,7 @@ img{
 }
 #pic1:hover{
     /* transform: translateX(550px); */
-    transform:perspective(100px) skew(20deg, 25deg);
+    transform:perspective(100px) skew(20deg, 35deg);
     /* transform-origin: bottom; */
 }
 
