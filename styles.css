@@ -6,6 +6,7 @@ body{
     margin: 0 auto;
     background: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)), url('images/magic.jpg');
     background-size: cover;
+    /* perspective: 100px; */
     /* background-repeat: no-repeat; */
 }
 
@@ -14,11 +15,16 @@ img{
     height: 250px;
 }
 
+#pic1{
+    transition-duration: 1500ms;
+    /* transform:perspective(100px) translate3d(10px, 150px, -115px); */
+}
 #pic1:hover{
-    transition: 3000ms;
-    transform: translateX(405px);
+    /* transform: translateX(550px); */
+    transform:perspective(100px) skew(20deg, 25deg);
+    /* transform-origin: bottom; */
 }
 
 #pic2{
-    
+    /* transform:perspective(100px) translatez(-15px); */
 }
